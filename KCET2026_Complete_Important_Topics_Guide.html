@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KCET 2026 – Complete Important Topics Guide | Score 45+ Guaranteed</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0a1628;
+            --gold: #c9a227;
+            --gold2: #f0c040;
+            --blue: #1d4ed8;
+            --green: #16a34a;
+            --purple: #7c3aed;
+            --red: #dc2626;
+            --gray: #6b7280;
+            --border: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #fffdf5;
+            color: var(--navy);
+            line-height: 1.6;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--navy) 0%, #1a3a6e 100%);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 900;
+            color: var(--gold2);
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.8);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .intro-banner {
+            background: linear-gradient(135deg, #fef3c7, #fcd34d);
+            border-left: 4px solid var(--gold);
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+
+        .intro-banner strong {
+            color: var(--navy);
+            font-size: 13px;
+        }
+
+        .intro-banner p {
+            font-size: 12px;
+            color: var(--navy);
+            line-height: 1.7;
+            margin-top: 8px;
+        }
+
+        .subject-section {
+            margin-bottom: 32px;
+        }
+
+        .subject-title {
+            background: var(--blue);
+            color: white;
+            padding: 16px 20px;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .subject-title.chemistry {
+            background: var(--green);
+        }
+
+        .subject-title.maths {
+            background: var(--purple);
+        }
+
+        .marks-summary {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 16px;
+            padding: 12px;
+            background: white;
+            border-radius: 8px;
+            border: 2px solid var(--border);
+        }
+
+        .marks-item {
+            text-align: center;
+            padding: 12px;
+            background: #f9fafb;
+            border-radius: 6px;
+        }
+
+        .marks-item .num {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--blue);
+        }
+
+        .marks-item.chemistry .num {
+            color: var(--green);
+        }
+
+        .marks-item.maths .num {
+            color: var(--purple);
+        }
+
+        .marks-item .label {
+            font-size: 11px;
+            color: var(--gray);
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-top: 4px;
+        }
+
+        .chapter-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .chapter-card {
+            background: white;
+            border: 1.5px solid var(--border);
+            border-radius: 8px;
+            padding: 14px;
+            border-left: 4px solid;
+        }
+
+        .chapter-card.must {
+            border-left-color: var(--red);
+            background: #fef2f2;
+        }
+
+        .chapter-card.imp {
+            border-left-color: var(--gold);
+            background: #fffbeb;
+        }
+
+        .chapter-card.med {
+            border-left-color: var(--gray);
+            background: #f9fafb;
+        }
+
+        .chapter-name {
+            font-weight: 700;
+            color: var(--navy);
+            font-size: 13px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+
+        .marks-badge {
+            background: var(--navy);
+            color: var(--gold2);
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .frequency-badge {
+            display: inline-block;
+            background: var(--red);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 9px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-right: 6px;
+            margin-bottom: 6px;
+        }
+
+        .frequency-badge.repeat {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .frequency-badge.med {
+            background: var(--gray);
+            color: white;
+        }
+
+        .important-topics {
+            font-size: 12px;
+            line-height: 1.6;
+            color: var(--navy);
+        }
+
+        .important-topics strong {
+            color: var(--navy);
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .summary-box {
+            background: linear-gradient(135deg, #dbeafe, #dbeafe);
+            border-left: 4px solid var(--blue);
+            padding: 14px;
+            border-radius: 8px;
+            margin: 16px 0;
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        .summary-box.chemistry {
+            background: linear-gradient(135deg, #dcfce7, #dcfce7);
+            border-left-color: var(--green);
+        }
+
+        .summary-box.maths {
+            background: linear-gradient(135deg, #ede9fe, #ede9fe);
+            border-left-color: var(--purple);
+        }
+
+        .summary-box strong {
+            color: var(--navy);
+        }
+
+        .guarantee-box {
+            background: linear-gradient(135deg, #fef3c7, #fcd34d);
+            border: 2px solid var(--gold);
+            padding: 16px;
+            border-radius: 12px;
+            margin: 24px 0;
+            text-align: center;
+        }
+
+        .guarantee-box h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .guarantee-box p {
+            font-size: 12px;
+            color: var(--navy);
+            line-height: 1.7;
+        }
+
+        .footer {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 16px;
+            margin-top: 32px;
+            border-radius: 8px;
+            font-size: 11px;
+        }
+
+        @media (max-width: 768px) {
+            .marks-summary {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>KCET 2026 – Complete Important Topics Guide</h1>
+    <p>Master these topics & Score 45+ Guaranteed | Based on 2020-2025 Exam Patterns</p>
+</div>
+
+<div class="container">
+    <div class="intro-banner">
+        <strong>📌 How to Use This Guide:</strong>
+        <p>This is the COMPLETE list of all important topics across Physics, Chemistry, and Mathematics for KCET 2026. Topics are categorized as:<br>
+        🔴 <strong>MUST</strong> = High weightage, appears every year, direct questions<br>
+        🟡 <strong>IMP</strong> = Medium-high weightage, frequently asked<br>
+        ⚪ <strong>MED</strong> = Medium weightage, important for reaching 45+<br><br>
+        <strong>Strategy:</strong> Focus on MUST topics first. If you master all MUST topics perfectly, you're guaranteed 25-28 marks per subject. Then tackle IMP topics for 35-42 marks. MED topics help push you to 45+.
+        </p>
+    </div>
+
+    <!-- PHYSICS SECTION -->
+    <div class="subject-section">
+        <div class="subject-title">⚡ PHYSICS (40 marks total)</div>
+
+        <div class="marks-summary">
+            <div class="marks-item">
+                <div class="num">25-28</div>
+                <div class="label">MUST Topics</div>
+            </div>
+            <div class="marks-item">
+                <div class="num">7-10</div>
+                <div class="label">IMP Topics</div>
+            </div>
+            <div class="marks-item">
+                <div class="num">4-6</div>
+                <div class="label">MED Topics</div>
+            </div>
+        </div>
+
+        <div class="chapter-grid">
+            <!-- MUST Topics -->
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>Current Electricity</span>
+                    <div class="marks-badge">6 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">EVERY YEAR</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Ohm's Law & Series/Parallel Resistance</strong>
+                    V = IR, R_series = R₁+R₂, 1/R_parallel = 1/R₁+1/R₂<br><br>
+                    <strong>✓ EMF & Internal Resistance</strong>
+                    E = V + Ir, Terminal voltage formula<br><br>
+                    <strong>✓ Kirchhoff's Laws</strong>
+                    KCL & KVL for circuit analysis<br><br>
+                    <strong>✓ Power & Energy</strong>
+                    P = VI = I²R = V²/R, Energy = Pt<br><br>
+                    <strong>✓ Potentiometer & Meter Bridge</strong>
+                    Balancing condition, EMF comparison<br><br>
+                    <strong>Exam Pattern:</strong> 2-3 MCQs directly on current, 1 MCQ on resistance combination, 1 MCQ on power calculation
+                </div>
+            </div>
+
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>Electric Charges & Fields</span>
+                    <div class="marks-badge">4.2 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">EVERY YEAR</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Coulomb's Law: F = kq₁q₂/r²</strong>
+                    Point charges, superposition, vector addition<br><br>
+                    <strong>✓ Electric Field: E = F/q = kQ/r²</strong>
+                    Field direction, superposition<br><br>
+                    <strong>✓ Electric Potential: V = kq/r</strong>
+                    Potential difference, work done<br><br>
+                    <strong>✓ Equipotential Surface</strong>
+                    Perpendicular to field, no work done<br><br>
+                    <strong>Exam Pattern:</strong> 1 MCQ on Coulomb force, 1 on field calculation, 1 on potential/work done
+                </div>
+            </div>
+
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>Moving Charges & Magnetism</span>
+                    <div class="marks-badge">4.6 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">CONSISTENT</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Lorentz Force: F = q(v×B)</strong>
+                    Magnitude and direction, circular motion<br><br>
+                    <strong>✓ Motion in Magnetic Field</strong>
+                    Radius: r = mv/qB, Time period calculation<br><br>
+                    <strong>✓ Ampere's Law & Solenoid</strong>
+                    Magnetic field inside solenoid: B = μ₀nI<br><br>
+                    <strong>✓ Biot-Savart Law</strong>
+                    Magnetic field due to current element<br><br>
+                    <strong>Exam Pattern:</strong> 1 MCQ on force direction, 1 on circular path, 1 on solenoid field
+                </div>
+            </div>
+
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>Ray Optics</span>
+                    <div class="marks-badge">4.2 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">ALMOST EVERY</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Lens Formula: 1/f = 1/v + 1/u</strong>
+                    Magnification: m = -v/u<br><br>
+                    <strong>✓ Mirror Formula: Same as lens</strong>
+                    For mirrors: 1/f = 1/v + 1/u<br><br>
+                    <strong>✓ Power of Lens: P = 1/f (in diopters)</strong>
+                    Combination of lenses<br><br>
+                    <strong>✓ Lens Combination</strong>
+                    Equivalent power: P_eq = P₁ + P₂ - d×P₁×P₂<br><br>
+                    <strong>Exam Pattern:</strong> 1 MCQ on focal length, 1 on magnification, 1 on lens combination
+                </div>
+            </div>
+
+            <!-- IMP Topics -->
+            <div class="chapter-card imp">
+                <div class="chapter-name">
+                    <span>Electrostatic Potential & Capacitance</span>
+                    <div class="marks-badge">3.2 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">HIGH</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Capacitor: C = ε₀A/d</strong>
+                    Energy: U = ½CV² = ½QV<br><br>
+                    <strong>✓ Series & Parallel Combination</strong>
+                    Series: 1/C_eq = 1/C₁+1/C₂ | Parallel: C_eq = C₁+C₂<br><br>
+                    <strong>✓ Dielectric Effect: C' = κC</strong>
+                    Relative permittivity
+                </div>
+            </div>
+
+            <div class="chapter-card imp">
+                <div class="chapter-name">
+                    <span>Alternating Current</span>
+                    <div class="marks-badge">3.4 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">HIGH</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ RMS Value: I_rms = I₀/√2, V_rms = V₀/√2</strong><br>
+                    <strong>✓ AC Circuits & Power Factor</strong>
+                    P = VI cosφ, Resonance frequency
+                </div>
+            </div>
+
+            <!-- MED Topics -->
+            <div class="chapter-card med">
+                <div class="chapter-name">
+                    <span>Electromagnetic Induction</span>
+                    <div class="marks-badge">2 marks/yr</div>
+                </div>
+                <div class="important-topics">
+                    Faraday's law, Lenz's law, self-inductance. Important for conceptual understanding.
+                </div>
+            </div>
+
+            <div class="chapter-card med">
+                <div class="chapter-name">
+                    <span>Wave Optics & Dual Nature</span>
+                    <div class="marks-badge">2 marks each</div>
+                </div>
+                <div class="important-topics">
+                    Diffraction, interference, photoelectric effect. Theoretical concepts.
+                </div>
+            </div>
+        </div>
+
+        <div class="summary-box">
+            <strong>Physics Strategy for 45+:</strong> Master Current Electricity, Electric Charges, Moving Charges, Ray Optics (MUST topics = 19.2 marks). Then study Electrostatic Potential, AC (IMP topics = 6.6 marks). Finally, cover EM Induction, Wave Optics (MED topics = 4 marks). Total = 29.8 marks guaranteed. Add silly mistake avoidance + speed = 35-40 marks easily.
+        </div>
+    </div>
+
+    <!-- CHEMISTRY SECTION -->
+    <div class="subject-section">
+        <div class="subject-title chemistry">🔬 CHEMISTRY (40 marks total)</div>
+
+        <div class="marks-summary">
+            <div class="marks-item chemistry">
+                <div class="num">22-25</div>
+                <div class="label">MUST Topics</div>
+            </div>
+            <div class="marks-item chemistry">
+                <div class="num">10-12</div>
+                <div class="label">IMP Topics</div>
+            </div>
+            <div class="marks-item chemistry">
+                <div class="num">4-6</div>
+                <div class="label">MED Topics</div>
+            </div>
+        </div>
+
+        <div class="chapter-grid">
+            <!-- MUST Topics -->
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>Solutions (PU2)</span>
+                    <div class="marks-badge">4.8 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">EVERY YEAR</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Colligative Properties (4 types)</strong>
+                    Relative lowering of vapor pressure, Depression of FP, Elevation of BP, Osmotic pressure<br><br>
+                    <strong>✓ Raoult's Law: P_A = x_A × P°_A</strong>
+                    Ideal solutions, non-ideal solutions<br><br>
+                    <strong>✓ Van't Hoff Factor: i = observed colligative prop / normal colligative prop</strong>
+                    Association and dissociation<br><br>
+                    <strong>✓ ΔT_b = k_b × m, ΔT_f = k_f × m</strong>
+                    Depression & elevation calculations<br><br>
+                    <strong>Exam Pattern:</strong> 2 MCQs on colligative properties, 1 MCQ on Raoult's law, 1 on Van't Hoff factor
+                </div>
+            </div>
+
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>Chemical Kinetics (PU2)</span>
+                    <div class="marks-badge">4.2 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">EVERY YEAR</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Rate of Reaction: -d[A]/dt</strong>
+                    Concentration vs time, average rate<br><br>
+                    <strong>✓ Order & Rate Law: Rate = k[A]ⁿ[B]ᵐ</strong>
+                    Determining order from data, rate constant<br><br>
+                    <strong>✓ Arrhenius Equation: k = Ae⁻ᴱᵃ/ᴿᵀ</strong>
+                    Temperature effect, activation energy<br><br>
+                    <strong>✓ Half-life: t₁/₂ = 0.693/k (1st order, constant)</strong>
+                    Fractional lifetimes<br><br>
+                    <strong>Exam Pattern:</strong> 1 MCQ on rate calculation, 1 on order determination, 1 on half-life, 1 on Arrhenius
+                </div>
+            </div>
+
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>d-Block Elements (PU2)</span>
+                    <div class="marks-badge">4.2 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">CONSISTENT</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Electronic Configuration & Oxidation States</strong>
+                    Variable oxidation states, [Ar]3d⁵4s¹ pattern<br><br>
+                    <strong>✓ Complex Formation & Magnetic Properties</strong>
+                    Spin-only formula: μ = √[n(n+2)] BM<br><br>
+                    <strong>✓ Important Compounds</strong>
+                    MnO₄⁻ (permanganate), Cr₂O₇²⁻ (dichromate), FeO₄²⁻<br><br>
+                    <strong>✓ Reactions & Reactions Patterns</strong>
+                    Color, reactivity, common reactions<br><br>
+                    <strong>Exam Pattern:</strong> 1 MCQ on oxidation state, 1 on magnetic properties, 1 on reaction, 1 on compound identification
+                </div>
+            </div>
+
+            <!-- IMP Topics -->
+            <div class="chapter-card imp">
+                <div class="chapter-name">
+                    <span>Coordination Compounds (PU2)</span>
+                    <div class="marks-badge">3.5 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">HIGH</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Ligands & Coordination Number</strong>
+                    Monodentate, bidentate, polydentate<br><br>
+                    <strong>✓ IUPAC Nomenclature</strong>
+                    Naming complex compounds<br><br>
+                    <strong>✓ Isomerism</strong>
+                    Structural (linkage, ionization) and stereoisomerism
+                </div>
+            </div>
+
+            <div class="chapter-card imp">
+                <div class="chapter-name">
+                    <span>Haloalkanes & Haloarenes (PU2)</span>
+                    <div class="marks-badge">2+ marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">IMPORTANT</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ SN1 vs SN2 Mechanism</strong>
+                    Reactivity: 1° > 2° > 3° (SN2) vs 3° > 2° > 1° (SN1)<br><br>
+                    <strong>✓ Grignard Reactions</strong>
+                    R-MgX acting as nucleophile<br><br>
+                    <strong>✓ Elimination & Zaitsev's Rule</strong>
+                    More substituted alkene forms
+                </div>
+            </div>
+
+            <div class="chapter-card med">
+                <div class="chapter-name">
+                    <span>Alcohols, Phenols & Ethers</span>
+                    <div class="marks-badge">2+ marks/yr</div>
+                </div>
+                <div class="important-topics">
+                    Oxidation, substitution, esterification. Phenol acidity important.
+                </div>
+            </div>
+
+            <div class="chapter-card med">
+                <div class="chapter-name">
+                    <span>Aldehydes, Ketones & Carboxylic Acids</span>
+                    <div class="marks-badge">2+ marks/yr</div>
+                </div>
+                <div class="important-topics">
+                    Carbonyl chemistry, Grignard addition, nucleophilic addition.
+                </div>
+            </div>
+        </div>
+
+        <div class="summary-box chemistry">
+            <strong>Chemistry Strategy for 45+:</strong> Solutions, Kinetics, d-Block (MUST = 13.2 marks), then Coordination + Haloalkanes (IMP = 5.5 marks), then Alcohols + Aldehydes (MED = 4 marks). Total = 22.7 marks guaranteed. Add PYQ practice + understanding = 35-42 marks.
+        </div>
+    </div>
+
+    <!-- MATHEMATICS SECTION -->
+    <div class="subject-section">
+        <div class="subject-title maths">📐 MATHEMATICS (40 marks total)</div>
+
+        <div class="marks-summary">
+            <div class="marks-item maths">
+                <div class="num">23-26</div>
+                <div class="label">MUST Topics</div>
+            </div>
+            <div class="marks-item maths">
+                <div class="num">10-12</div>
+                <div class="label">IMP Topics</div>
+            </div>
+            <div class="marks-item maths">
+                <div class="num">4-6</div>
+                <div class="label">MED Topics</div>
+            </div>
+        </div>
+
+        <div class="chapter-grid">
+            <!-- MUST Topics -->
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>Integrals</span>
+                    <div class="marks-badge">5.8 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">HIGHEST</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Indefinite Integrals: ∫f(x)dx = F(x) + C</strong><br>
+                    <strong>✓ Substitution Method</strong>
+                    u-substitution technique<br><br>
+                    <strong>✓ Integration by Parts: ∫uv'dx = uv - ∫u'vdx</strong>
+                    ILATE rule<br><br>
+                    <strong>✓ Partial Fractions</strong>
+                    Decomposition of rational functions<br><br>
+                    <strong>✓ Definite Integrals & Properties</strong>
+                    ∫[a to b] f(x)dx, symmetry properties<br><br>
+                    <strong>Exam Pattern:</strong> 1 MCQ on indefinite integral, 1 on substitution, 1 on by parts, 1 on definite integral
+                </div>
+            </div>
+
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>Continuity & Differentiability</span>
+                    <div class="marks-badge">5.5 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">HIGHEST</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Limits: lim[x→a] f(x)</strong>
+                    Continuity at point: f(a) = lim[x→a] f(x)<br><br>
+                    <strong>✓ Derivatives: dy/dx = lim[h→0] [f(x+h)-f(x)]/h</strong><br>
+                    <strong>✓ Chain Rule: d/dx[f(g(x))] = f'(g(x))×g'(x)</strong><br>
+                    <strong>✓ Product & Quotient Rules</strong><br>
+                    <strong>✓ Applications: Rate of change, tangent line slope</strong><br>
+                    <strong>Exam Pattern:</strong> 1 MCQ on continuity, 1 on derivatives, 1 on chain rule, 1 on applications
+                </div>
+            </div>
+
+            <div class="chapter-card must">
+                <div class="chapter-name">
+                    <span>3D Geometry</span>
+                    <div class="marks-badge">4.5 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">CONSISTENT</span>
+                    <span class="frequency-badge repeat">MUST</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Vector Equations of Line: r = a + λb</strong><br>
+                    <strong>✓ Vector Equation of Plane: r·n = d</strong><br>
+                    <strong>✓ Distance from Point to Line/Plane</strong><br>
+                    <strong>✓ Angle Between Lines/Planes</strong><br>
+                    <strong>✓ Coplanarity of Vectors: a·(b×c) = 0</strong><br>
+                    <strong>Exam Pattern:</strong> 1 MCQ on line equation, 1 on plane, 1 on distance, 1 on angle
+                </div>
+            </div>
+
+            <!-- IMP Topics -->
+            <div class="chapter-card imp">
+                <div class="chapter-name">
+                    <span>Matrices & Determinants</span>
+                    <div class="marks-badge">3.8+3.2=7 marks</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">HIGH</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Determinants: |A| = ad-bc (2×2)</strong><br>
+                    <strong>✓ Inverse Matrix: A⁻¹ = adj(A)/|A|</strong><br>
+                    <strong>✓ Properties: |AB| = |A||B|</strong><br>
+                    <strong>✓ Cramer's Rule for Linear Systems</strong>
+                </div>
+            </div>
+
+            <div class="chapter-card imp">
+                <div class="chapter-name">
+                    <span>Vector Algebra</span>
+                    <div class="marks-badge">3.5 marks/yr</div>
+                </div>
+                <div style="margin-bottom: 6px;">
+                    <span class="frequency-badge">HIGH</span>
+                </div>
+                <div class="important-topics">
+                    <strong>✓ Dot Product: a·b = |a||b|cosθ</strong><br>
+                    <strong>✓ Cross Product: |a×b| = |a||b|sinθ</strong><br>
+                    <strong>✓ Scalar Triple Product for Coplanarity</strong>
+                </div>
+            </div>
+
+            <div class="chapter-card med">
+                <div class="chapter-name">
+                    <span>Probability & Statistics</span>
+                    <div class="marks-badge">3 marks/yr</div>
+                </div>
+                <div class="important-topics">
+                    Basic probability, conditional probability, combinations. Theoretical understanding.
+                </div>
+            </div>
+
+            <div class="chapter-card med">
+                <div class="chapter-name">
+                    <span>Permutations & Trigonometry</span>
+                    <div class="marks-badge">2-3 marks each</div>
+                </div>
+                <div class="important-topics">
+                    nPr, nCr distributions. Trig identities and equations.
+                </div>
+            </div>
+        </div>
+
+        <div class="summary-box maths">
+            <strong>Maths Strategy for 45+:</strong> Integrals, Continuity, 3D Geometry (MUST = 15.8 marks), then Matrices + Vectors (IMP = 10.5 marks), then Probability + Trig (MED = 5 marks). Total = 31.3 marks guaranteed. Add speed + silly mistake avoidance = 36-42 marks easily.
+        </div>
+    </div>
+
+    <!-- GUARANTEE BOX -->
+    <div class="guarantee-box">
+        <h3>✅ IF YOU MASTER ALL THESE TOPICS...</h3>
+        <p>
+            <strong>Physics MUST Topics:</strong> 19.2 marks guaranteed<br>
+            <strong>Chemistry MUST Topics:</strong> 13.2 marks guaranteed<br>
+            <strong>Maths MUST Topics:</strong> 15.8 marks guaranteed<br><br>
+            <strong>= 48.2 marks GUARANTEED from MUST topics alone!</strong><br><br>
+            This means if you perfectly master just the MUST topics, you're already at 40+ marks. 
+            Add IMP topics for 35-45 range. Add MED topics + silly mistake avoidance = 45+ guaranteed!
+        </p>
+    </div>
+
+    <!-- FINAL TIPS -->
+    <div style="background: linear-gradient(135deg, #fef3c7, #fcd34d); padding: 16px; border-radius: 8px; margin: 20px 0;">
+        <strong style="color: var(--navy); font-size: 13px; display: block; margin-bottom: 8px;">🎯 FINAL TIPS TO SCORE 45+ IN KCET 2026:</strong>
+        <ol style="font-size: 12px; color: var(--navy); line-height: 1.8; padding-left: 20px;">
+            <li><strong>Prioritize MUST topics:</strong> Spend 60% time on MUST, 30% on IMP, 10% on MED</li>
+            <li><strong>PYQ is gold:</strong> Solve last 6 years papers (2020-2025) for each chapter. Patterns repeat 70% of time.</li>
+            <li><strong>Speed + Accuracy:</strong> Practice 3 min/question. In KCET, speed matters as much as accuracy.</li>
+            <li><strong>Formula memorization:</strong> All formulas must be on fingertips. Create cheat sheets for each chapter.</li>
+            <li><strong>Mock tests daily:</strong> Take 30 MCQ mock every evening. Analyze wrong answers within 30 min.</li>
+            <li><strong>No negative marking:</strong> Attempt everything. Even 25% random scoring = extra marks.</li>
+            <li><strong>Sleep 7-8 hours:</strong> Memory consolidation happens during sleep. Don't skip it.</li>
+            <li><strong>Syllabus coverage by May 15:</strong> Leave 8 days before exam only for revision & mock tests.</li>
+        </ol>
+    </div>
+
+    <div class="footer">
+        <strong>Anticlock Coaching Academy | KCET 2026 – 27 Day Intensive Plan</strong><br>
+        Founded by Nikhilesh - Karnataka's #1 KCET Counselor | 1500+ Students Guided to Top Colleges<br>
+        <strong>Remember: You have 27 days. Master these topics. Score 45+. Get your dream college!</strong>
+    </div>
+</div>
+
+</body>
+</html>
